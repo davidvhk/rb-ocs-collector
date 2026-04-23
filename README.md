@@ -110,5 +110,3 @@ Verify the service is listening by simulating a prolog request:
 ```bash
 curl -X POST http://localhost:8088/ocsinventory -d "<QUERY>PROLOG</QUERY>"
 ```
-Y>"
-```
