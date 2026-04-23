@@ -1,0 +1,21 @@
+listen_addr: "0.0.0.0:8088"
+debug: true
+
+kafka:
+  brokers: ["localhost:9092"]
+  topic: "rb_ocs"
+  compression: "gzip"
+  required_acks: 1
+
+# Field mapping from OCS XML to Kafka JSON
+# You can now specify ANY path using dot notation.
+# Example: REQUEST.CONTENT.HARDWARE.NAME
+fields:
+  inventory_timestamp: "REQUEST.CONTENT.HARDWARE.DATELASTLOGGEDUSER"
+  hostname: "REQUEST.CONTENT.HARDWARE.NAME"
+  ip_address: "REQUEST.CONTENT.HARDWARE.IPADDR"
+  os: "REQUEST.CONTENT.HARDWARE.OSNAME"
+  uuid: "REQUEST.CONTENT.HARDWARE.UUID"
+  device_id: "REQUEST.DEVICEID"
+  # You can add "whatever" here:
+  # cpu_model: "REQUEST.CONTENT.CPUS.CPU.TYPE"

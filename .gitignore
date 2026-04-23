@@ -1,0 +1,16 @@
+# Go
+# Binaries
+rb-ocs-collector
+ocs-paths
+# Test binaries
+*.test
+# Cache
+.cache/
+
+# Build / RPM
+rpmbuild/
+
+# OS
+.DS_Store
+.idea/
+.vscode/

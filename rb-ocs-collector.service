@@ -1,0 +1,12 @@
+[Unit]
+Description=RB OCS Collector Service
+After=network.target
+
+[Service]
+ExecStart=/usr/bin/rb-ocs-collector -config /etc/rb-ocs-collector/config.yaml
+Restart=on-failure
+User=rb-ocs-collector
+Group=rb-ocs-collector
+
+[Install]
+WantedBy=multi-user.target
